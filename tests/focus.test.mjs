@@ -23,9 +23,9 @@ test('open-source filter requires inspected project licenses, not a generic tool
   assert.match(focusProfile(c,s=>s),/not a security audit/);
 });
 test('all inspected open-source projects have scoped roles, dated license snapshots and source links',()=>{
-  const checked=data.charities.filter(hasVerifiedOpenSource);assert.equal(checked.length,68);
+  const checked=data.charities.filter(hasVerifiedOpenSource);assert.equal(checked.length,71);
   for(const c of checked){
-    assert.equal(c.openSource.reviewedAt,c.reviewBatch==='2026-10-28-tools-01'?'2026-10-28':'2026-10-27');
+    assert.equal(c.openSource.reviewedAt,c.reviewBatch==='2026-12-11-tools-01'?'2026-12-11':c.reviewBatch==='2026-10-28-tools-01'?'2026-10-28':'2026-10-27');
     for(const p of c.openSource.projects){
       assert.ok(['maintainer','steward','fiscal_sponsor'].includes(p.role));assert.ok(['not_archived','archive_status_unverified'].includes(p.repositoryStatus));
       assert.ok(p.scope.length>70);assert.ok(p.name);assert.ok(c.sources.some(s=>s.url===p.repositoryUrl));assert.ok(c.sources.some(s=>s.url===p.licenseUrl));
@@ -82,6 +82,25 @@ test('focus metadata never changes an assessment or asserts checklist affiliatio
   assert.deepEqual(assess(c.scores),assess({...c,checklistAlignment:undefined,tooling:undefined}.scores));
   assert.match(focusProfile(c,s=>s),/Explicit checklist adoption: not verified/);
   assert.equal(focusProfile({},s=>s),'');
+});
+test('December tools batch separates current programmes, retired APIs, nonprofit chapters and content rights',()=>{
+  const batch=data.charities.filter(c=>c.reviewBatch==='2026-12-11-tools-01');assert.equal(batch.length,6);
+  assert.equal(batch.filter(hasVerifiedOpenSource).length,3);
+  for(const c of batch){
+    assert.equal(c.lastReviewed,'2026-12-11');assert.equal(c.scores.additionality,null);assert.equal(c.scores.agency,null);
+    assert.equal(c.selectionType,'illustrative');assert.equal(c.externalEvaluator,null);assert.equal(c.checklistAlignment.adoption,'not_verified');
+    assert.ok(c.sources.every(s=>s.type==='official'&&s.accessedAt==='2026-12-11'));assert.ok(c.evaluationScope.length>70);assert.ok(c.falsifiableClaim.length>70);
+    for(const rationale of Object.values(c.rationales))assert.ok(rationale.length>70);
+  }
+  const get=id=>batch.find(c=>c.id===id);
+  assert.equal(get('openstreetmap-us').openSource.projects[0].repositoryUrl,'https://github.com/maproulette/maproulette-frontend');
+  assert.match(get('openstreetmap-us').limitations,/dissolving their steering committees/);assert.match(get('openstreetmap-us').limitations,/October 9/);
+  assert.match(get('open-knowledge-brasil').limitations,/19\.131\.243\/0001-97/);assert.equal(get('open-knowledge-brasil').openSource.projects[0].licenseLabel,'MIT');
+  assert.equal(get('open-state-foundation').openSource.projects[0].repositoryUrl,'https://github.com/openstate/vraaghetze');
+  assert.equal(get('open-state-foundation').openSource.projects[0].licenseLabel,'EUPL-1.2');assert.match(get('open-state-foundation').limitations,/November 1, 2026/);
+  assert.equal(hasVerifiedOpenSource(get('data-friendly-space')),false);assert.match(get('data-friendly-space').limitations,/not treated as proof of present stewardship/);
+  assert.equal(hasVerifiedOpenSource(get('cartong')),false);assert.match(get('cartong').limitations,/490 816 345/);
+  assert.equal(hasVerifiedOpenSource(get('public-knowledge')),false);assert.match(get('public-knowledge').limitations,/CC BY-SA 4\.0/);assert.match(get('public-knowledge').limitations,/labels its donor list as 2025/);
 });
 test('October 28 tools batch separates CIC, nonprofit identities, historical origins and data/content terms',()=>{
   const batch=data.charities.filter(c=>c.reviewBatch==='2026-10-28-tools-01');assert.equal(batch.length,6);

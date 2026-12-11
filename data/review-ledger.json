@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-10-28",
-  "continuingReview": "The completed October 27 first-edition audit covers its original 200-profile milestone. Later source-checked batches expand the cohort without retroactively expanding that audit; each release needs its own live verification. Six profiles were added in 2026-10-28-tools-01.",
+  "updatedAt": "2026-12-11",
+  "continuingReview": "The completed October 27 first-edition audit covers its original 200-profile milestone. Later source-checked batches expand the cohort without retroactively expanding that audit; each release needs its own live verification. Six profiles were added in 2026-10-28-tools-01 and six more in 2026-12-11-tools-01. Earlier profiles, evaluator labels and source dates were not re-audited by this update.",
   "goal": {
     "targetProfiles": 200,
     "baselineProfiles": 82,
@@ -68,6 +68,72 @@
     "publicationPolicy": "This source-snapshot completion record does not verify its own deployment. Exact production commit, domain, pages, stills, motion and data must pass the separate release check."
   },
   "entries": [
+    {
+      "id": "data-friendly-space",
+      "name": "Data Friendly Space",
+      "status": "included",
+      "profilePath": "/charities/data-friendly-space/",
+      "decisionAt": "2026-12-11",
+      "reviewBatch": "2026-12-11-tools-01",
+      "reason": "Source-checked December continuation: distinct legal/program scope, dated mechanism evidence, six rationales, limits and a testable question; not independent effectiveness validation.",
+      "independentHumanReview": "pending",
+      "affectedCommunityReview": "pending"
+    },
+    {
+      "id": "cartong",
+      "name": "CartONG",
+      "status": "included",
+      "profilePath": "/charities/cartong/",
+      "decisionAt": "2026-12-11",
+      "reviewBatch": "2026-12-11-tools-01",
+      "reason": "Source-checked December continuation: distinct legal/program scope, dated mechanism evidence, six rationales, limits and a testable question; not independent effectiveness validation.",
+      "independentHumanReview": "pending",
+      "affectedCommunityReview": "pending"
+    },
+    {
+      "id": "openstreetmap-us",
+      "name": "OpenStreetMap US",
+      "status": "included",
+      "profilePath": "/charities/openstreetmap-us/",
+      "decisionAt": "2026-12-11",
+      "reviewBatch": "2026-12-11-tools-01",
+      "reason": "Source-checked December continuation: distinct legal/program scope, dated mechanism evidence, six rationales, limits and a testable question; not independent effectiveness validation.",
+      "independentHumanReview": "pending",
+      "affectedCommunityReview": "pending"
+    },
+    {
+      "id": "open-knowledge-brasil",
+      "name": "Open Knowledge Brasil",
+      "status": "included",
+      "profilePath": "/charities/open-knowledge-brasil/",
+      "decisionAt": "2026-12-11",
+      "reviewBatch": "2026-12-11-tools-01",
+      "reason": "Source-checked December continuation: distinct legal/program scope, dated mechanism evidence, six rationales, limits and a testable question; not independent effectiveness validation.",
+      "independentHumanReview": "pending",
+      "affectedCommunityReview": "pending"
+    },
+    {
+      "id": "open-state-foundation",
+      "name": "Open State Foundation",
+      "status": "included",
+      "profilePath": "/charities/open-state-foundation/",
+      "decisionAt": "2026-12-11",
+      "reviewBatch": "2026-12-11-tools-01",
+      "reason": "Source-checked December continuation: distinct legal/program scope, dated mechanism evidence, six rationales, limits and a testable question; not independent effectiveness validation.",
+      "independentHumanReview": "pending",
+      "affectedCommunityReview": "pending"
+    },
+    {
+      "id": "public-knowledge",
+      "name": "Public Knowledge",
+      "status": "included",
+      "profilePath": "/charities/public-knowledge/",
+      "decisionAt": "2026-12-11",
+      "reviewBatch": "2026-12-11-tools-01",
+      "reason": "Source-checked December continuation: distinct legal/program scope, dated mechanism evidence, six rationales, limits and a testable question; not independent effectiveness validation.",
+      "independentHumanReview": "pending",
+      "affectedCommunityReview": "pending"
+    },
     {
       "id": "openemr-foundation",
       "name": "OpenEMR Foundation",

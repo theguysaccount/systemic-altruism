@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "0.4.8",
-  "reviewedAt": "2026-10-28",
+  "schemaVersion": "0.4.9",
+  "reviewedAt": "2026-12-11",
   "license": "CC-BY-4.0 for original annotations only; external sources retain their own rights",
   "scoreStatus": "editorial_hypothesis",
-  "coverage": "206 scoped preliminary assessment profiles, including six additions in the October 28 tools batch. The completed first-edition milestone was 200 profiles; subsequent batches require their own publication checks. Purposefully selected, not comprehensive. Nonprofit legal forms differ: Apperta is a not-for-profit CIC, not a registered charity. License checks cover named repositories, not whole organizations or outcomes. Focus tags and checklist mappings are editorial and do not establish adoption, effectiveness or independent recommendation. Human and affected-community validation remain outstanding.",
+  "coverage": "212 scoped preliminary assessment profiles, including six additions in the December 11 tools batch. The completed first-edition milestone was 200 profiles; subsequent batches require their own publication checks. Purposefully selected, not comprehensive. Nonprofit legal forms differ: Apperta is a not-for-profit CIC, not a registered charity. License checks cover named repositories, not whole organizations or outcomes. Focus tags and checklist mappings are editorial and do not establish adoption, effectiveness or independent recommendation. Human and affected-community validation remain outstanding.",
   "weightingMethod": {"version":"0.2","defaultPreset":"systemic","weights":{"depth":35,"reach":25,"durability":15,"scalability":15,"additionality":5,"agency":5},"sourceUrl":"https://humanityschecklist.org/blog/systemic-altruism/","sourceAccessedAt":"2026-10-26","interpretation":"Weights are this project's proposed interpretation of the practice, not percentages specified by Humanity's Checklist or empirically calibrated impact multipliers."},
   "charities": [
     {
@@ -16275,6 +16275,628 @@
         "sourceUrls": [
           "https://www.sociocracyforall.org/about-sociocracy-for-all/",
           "https://www.sociocracyforall.org/donate/"
+        ]
+      }
+    },
+    {
+      "category": "Justice & public goods",
+      "externalEvaluator": null,
+      "evaluatorUrl": null,
+      "evidenceLevel": "Dated primary-source mechanism and identity review; no independent effectiveness validation in this batch",
+      "confidence": "Low–medium for the documented mechanism; low for causal impact and funding comparisons",
+      "scoreStatus": "editorial_hypothesis",
+      "lastReviewed": "2026-12-11",
+      "reviewBatch": "2026-12-11-tools-01",
+      "selectionStatement": "Illustrative, scoped inclusion; no independent evaluator recommendation verified in this batch",
+      "evaluatorLabel": null,
+      "selectionType": "illustrative",
+      "evaluatorStatus": "not_verified",
+      "id": "data-friendly-space",
+      "name": "Data Friendly Space",
+      "website": "https://www.datafriendlyspace.org/",
+      "mechanism": "Share humanitarian analysis tools and information-management capacity",
+      "summary": "Data Friendly Space develops digital tools and analysis for social-impact organizations. Its current GANNET suite combines humanitarian information workflows with generative AI and analyst review, potentially reducing duplicated analysis work.",
+      "sources": [
+        {
+          "url": "https://www.datafriendlyspace.org/about-us",
+          "title": "DFS — current organization, mission and governance",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.datafriendlyspace.org/what-we-do",
+          "title": "DFS — technology, analysis and ecosystem work",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.datafriendlyspace.org/our-work/gannet",
+          "title": "GANNET — current tool design, partners and self-reported claims",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.datafriendlyspace.org/financials",
+          "title": "DFS — published historical filing links, not a current financial audit",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://charities.systemicaltruism.com/api/registry?q=832368839&limit=3",
+          "title": "Fixed September 8, 2026 IRS identity snapshot — Data Friendly Space",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        }
+      ],
+      "scores": {
+        "depth": 2,
+        "reach": 3,
+        "durability": 2,
+        "scalability": 3,
+        "additionality": null,
+        "agency": null
+      },
+      "rationales": {
+        "depth": "Common analysis infrastructure can change information workflows across aid organizations, but a faster report alone does not remove the institutions producing humanitarian need.",
+        "reach": "Tools are designed for multiple humanitarian actors and information sources; this review did not independently verify active users, adoption breadth or response coverage.",
+        "durability": "Reusable workflows and analytical knowledge may persist, while model access, hosted infrastructure, source updates and human review require continuing resources.",
+        "scalability": "Shared software can reduce repeated development, but context-specific validation, paid computing, data access and analyst oversight constrain low-cost replication.",
+        "additionality": "Unknown: current activity and funding appeals do not establish the marginal funding gap, delivery capacity or what an additional unrestricted donation would change.",
+        "agency": "Unknown: staff elections, community feedback and user-centred design do not establish affected people’s binding authority over budgets, priorities, deployment or withdrawal."
+      },
+      "limitations": "Scoped to Data Friendly Space, EIN 83-2368839, whose current organizational pages match the Williamsburg organization in the fixed IRS identity snapshot. That dated record is not a live tax-eligibility audit. Published financial links are historical; direct access to the cited IRS filing was blocked, and no financial review is claimed. Earlier DEEP developer activity is not treated as proof of present stewardship or a license for GANNET. No named current GANNET repository/license was resolved in this review, so no open-source badge is assigned. Claims of faster responses, greater efficiency, complete data control, analyst validation, encryption and uptime are the provider’s claims, not independently verified results. AI errors, missing sources, model/service terms and sensitive operational data remain material risks.",
+      "falsifiableClaim": "For a humanitarian organization using a specified GANNET workflow, does blinded comparison with its prior process show accurate, source-traceable analysis with less total staff effort, counting correction, oversight and computing costs, without exposing sensitive information?",
+      "evaluationScope": "Data Friendly Space’s current nonprofit digital-tool and humanitarian-analysis role, with GANNET as the current example; not all DEEP governance, partner organizations, model providers or claimed response outcomes.",
+      "tooling": {
+        "kind": "software",
+        "summary": "Shared analysis workflows and digital tools can help charities handle fragmented humanitarian information without each building a specialist platform.",
+        "sourceUrls": [
+          "https://www.datafriendlyspace.org/about-us",
+          "https://www.datafriendlyspace.org/what-we-do",
+          "https://www.datafriendlyspace.org/our-work/gannet"
+        ],
+        "reviewedAt": "2026-12-11"
+      },
+      "checklistAlignment": {
+        "basis": "editorial_mapping",
+        "sources": [
+          "coordination"
+        ],
+        "rationale": "Shared information workflows and cooperation between humanitarian actors provide a partial coordination mechanism; they do not establish verified accuracy, effective allocation or checklist adoption.",
+        "adoption": "not_verified",
+        "mappedAt": "2026-12-11",
+        "sourceUrls": [
+          "https://www.datafriendlyspace.org/about-us",
+          "https://www.datafriendlyspace.org/what-we-do",
+          "https://www.datafriendlyspace.org/our-work/gannet"
+        ]
+      }
+    },
+    {
+      "category": "Justice & public goods",
+      "externalEvaluator": null,
+      "evaluatorUrl": null,
+      "evidenceLevel": "Dated primary-source mechanism and identity review; no independent effectiveness validation in this batch",
+      "confidence": "Low–medium for the documented mechanism; low for causal impact and funding comparisons",
+      "scoreStatus": "editorial_hypothesis",
+      "lastReviewed": "2026-12-11",
+      "reviewBatch": "2026-12-11-tools-01",
+      "selectionStatement": "Illustrative, scoped inclusion; no independent evaluator recommendation verified in this batch",
+      "evaluatorLabel": null,
+      "selectionType": "illustrative",
+      "evaluatorStatus": "not_verified",
+      "id": "cartong",
+      "name": "CartONG",
+      "website": "https://www.cartong.org/en/",
+      "mechanism": "Transfer mapping and responsible-data capability to humanitarian organizations",
+      "summary": "CartONG supports humanitarian and development organizations with mapping, data collection, information-management strategy and training. Its enabling role is helping organizations use and govern data appropriately rather than duplicate specialist infrastructure.",
+      "sources": [
+        {
+          "url": "https://www.cartong.org/en/about-us/who-we-are/",
+          "title": "CartONG — current mission, association governance and tool-agnostic approach",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.cartong.org/en/our-work/our-services/",
+          "title": "CartONG — organizational tools, capacity and sector learning",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.cartong.org/en/legal-mentions/",
+          "title": "CartONG — French association identity and communication-platform terms",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        }
+      ],
+      "scores": {
+        "depth": 2,
+        "reach": 2,
+        "durability": 2,
+        "scalability": 3,
+        "additionality": null,
+        "agency": null
+      },
+      "rationales": {
+        "depth": "Information-management strategy and skills can improve an organization’s operating routines, but technical support alone does not establish changes to upstream rules or incentives.",
+        "reach": "Work is mediated through partner organizations and tailored assistance; sector learning can travel further, but current consequential adoption was not independently established.",
+        "durability": "Transferred skills and governance routines can outlast a support engagement, while staff turnover, platform maintenance and changing humanitarian contexts limit persistence.",
+        "scalability": "Shared learning and reusable methods can spread across organizations, but needs analysis, local context, facilitation and implementation support remain labour-intensive.",
+        "additionality": "Unknown: current activity and funding appeals do not establish the marginal funding gap, delivery capacity or what an additional unrestricted donation would change.",
+        "agency": "Unknown: staff elections, community feedback and user-centred design do not establish affected people’s binding authority over budgets, priorities, deployment or withdrawal."
+      },
+      "limitations": "CartONG’s current legal notice identifies a French loi 1901 association, SIREN 490 816 345 and SIRET 490 816 345 00030. This is a scoped identity review, not a donation-eligibility or regulatory audit. Staff and member governance are distinct from beneficiary decision rights. The current website describes a tool-agnostic approach; using OpenStreetMap or other open-source software is not proof that every CartONG resource is openly licensed. The site’s communication-platform terms reserve broad content rights, subject to specific permissions and exceptions. No named software repository/license was inspected here and no open-source badge is assigned. Better maps, training and data practices are not independently demonstrated aid outcomes or a guarantee of safe handling of sensitive locations and personal data.",
+      "falsifiableClaim": "After a defined CartONG support engagement, can a partner charity independently maintain a useful, consent-aware mapping or information workflow six months later, with fewer material data errors and without continued dependence on external specialists?",
+      "evaluationScope": "CartONG’s French association and its mapping, data-governance and capacity-building services; not every partner NGO, third-party platform or a separate charity for each training resource.",
+      "tooling": {
+        "kind": "capacity",
+        "summary": "Tailored data tools, staff training and responsible information-management methods can make other charities less dependent on duplicated specialist work.",
+        "sourceUrls": [
+          "https://www.cartong.org/en/about-us/who-we-are/",
+          "https://www.cartong.org/en/our-work/our-services/",
+          "https://www.cartong.org/en/legal-mentions/"
+        ],
+        "reviewedAt": "2026-12-11"
+      },
+      "checklistAlignment": {
+        "basis": "editorial_mapping",
+        "sources": [
+          "coordination"
+        ],
+        "rationale": "Information-management practices, skill transfer and shared sector learning connect partially to coordination. Neither tool use nor collaborative language proves affected-community authority.",
+        "adoption": "not_verified",
+        "mappedAt": "2026-12-11",
+        "sourceUrls": [
+          "https://www.cartong.org/en/about-us/who-we-are/",
+          "https://www.cartong.org/en/our-work/our-services/",
+          "https://www.cartong.org/en/legal-mentions/"
+        ]
+      }
+    },
+    {
+      "category": "Justice & public goods",
+      "externalEvaluator": null,
+      "evaluatorUrl": null,
+      "evidenceLevel": "Dated primary-source mechanism and identity review; no independent effectiveness validation in this batch",
+      "confidence": "Low–medium for the documented mechanism; low for causal impact and funding comparisons",
+      "scoreStatus": "editorial_hypothesis",
+      "lastReviewed": "2026-12-11",
+      "reviewBatch": "2026-12-11-tools-01",
+      "selectionStatement": "Illustrative, scoped inclusion; no independent evaluator recommendation verified in this batch",
+      "evaluatorLabel": null,
+      "selectionType": "illustrative",
+      "evaluatorStatus": "not_verified",
+      "id": "openstreetmap-us",
+      "name": "OpenStreetMap US",
+      "website": "https://openstreetmap.us/",
+      "mechanism": "Maintain shared mapping-quality tools and volunteer infrastructure",
+      "summary": "OpenStreetMap US supports the US mapping community and directly runs MapRoulette and OSMCha as programmes. MapRoulette organizes small map-improvement tasks and organizational workflows that public-interest mapping groups can reuse.",
+      "sources": [
+        {
+          "url": "https://openstreetmap.us/about/",
+          "title": "OSM US — nonprofit mission and local-chapter relationship",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://openstreetmap.us/our-work/maproulette/",
+          "title": "MapRoulette — current programme and maintainer role",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://openstreetmap.us/news/2026/01/maproulette-and-osmcha-become-programs/",
+          "title": "January 15, 2026 — transition from autonomous Charter Projects to directly managed programmes",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://community.openstreetmap.org/t/maproulette-security-incident-october-2026/148566",
+          "title": "Maintainer disclosure dated October 9, 2026 — reported fixes and revocations",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://charities.systemicaltruism.com/api/registry?q=272375394&limit=3",
+          "title": "Fixed September 8, 2026 IRS identity snapshot — OpenStreetMap United States Inc",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/maproulette/maproulette-frontend",
+          "title": "MapRoulette frontend — repository, README and archive-status check",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/maproulette/maproulette-frontend/blob/main/LICENSE",
+          "title": "MapRoulette frontend — inspected MIT license file",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        }
+      ],
+      "scores": {
+        "depth": 2,
+        "reach": 3,
+        "durability": 3,
+        "scalability": 4,
+        "additionality": null,
+        "agency": null
+      },
+      "rationales": {
+        "depth": "Shared mapping-quality infrastructure can improve common operational data and contributor workflows, but fixing map issues alone does not change land rights or guarantee service delivery.",
+        "reach": "A reusable task platform can support many mapping groups and organizational workflows; global-map participation is not independently measured attributable reach for the US nonprofit.",
+        "durability": "Maintained software and community map improvements may persist beyond an individual grant; the documented funding interruption illustrates continuing maintenance dependence.",
+        "scalability": "Task software and APIs can be reused without rebuilding the platform, while geographic verification, moderation, hosting and volunteer effort still require resources.",
+        "additionality": "Unknown: current activity and funding appeals do not establish the marginal funding gap, delivery capacity or what an additional unrestricted donation would change.",
+        "agency": "Unknown: staff elections, community feedback and user-centred design do not establish affected people’s binding authority over budgets, priorities, deployment or withdrawal."
+      },
+      "limitations": "OpenStreetMap United States Inc, EIN 27-2375394, is the distinct US nonprofit/local chapter, not the already assessed global OpenStreetMap Foundation or Humanitarian OpenStreetMap Team. The fixed IRS snapshot is dated identity evidence, not current donation advice. The January 15, 2026 announcement moves MapRoulette and OSMCha from autonomous Charter Projects to directly managed programmes, dissolving their steering committees; the older fiscal-sponsor model is not presented as current. Only the MapRoulette frontend MIT license is checked, not backend components, the OpenStreetMap database, imagery or other tools. An October 9 maintainer disclosure reported credential/email exposure vulnerabilities, fixes and credential revocations, with no evidence of exploitation in server logs; this is not this tracker’s security audit or proof of present safety. No active-user total, map accuracy or humanitarian outcome was independently validated.",
+      "falsifiableClaim": "When a nonprofit mapping team uses a defined MapRoulette challenge, do independently sampled map records become more accurate and useful for its stated service need, counting verification and moderation effort and avoiding harmful edits?",
+      "evaluationScope": "The separate OpenStreetMap US nonprofit’s current mapping infrastructure and directly managed MapRoulette programme, not the global foundation, HOT, every map contributor or all map-derived outcomes.",
+      "tooling": {
+        "kind": "software",
+        "summary": "Reusable map-quality tasks, team workflows and contributor infrastructure can help charities organize mapping work rather than build their own task platform.",
+        "sourceUrls": [
+          "https://openstreetmap.us/about/",
+          "https://openstreetmap.us/our-work/maproulette/",
+          "https://openstreetmap.us/news/2026/01/maproulette-and-osmcha-become-programs/"
+        ],
+        "reviewedAt": "2026-12-11"
+      },
+      "openSource": {
+        "status": "license_verified",
+        "reviewedAt": "2026-12-11",
+        "projects": [
+          {
+            "name": "MapRoulette frontend",
+            "repositoryUrl": "https://github.com/maproulette/maproulette-frontend",
+            "licenseUrl": "https://github.com/maproulette/maproulette-frontend/blob/main/LICENSE",
+            "licenseLabel": "MIT",
+            "licenseBlobSha": "0e4cc1cc6419082d329744ca4f8ef37b27f2a8c9",
+            "role": "maintainer",
+            "repositoryStatus": "not_archived",
+            "scope": "OSM US directly manages MapRoulette as a programme after its January 2026 transition. This MIT snapshot covers the current frontend repository, not its backend, every OSM US tool, the OSM database, imagery, credentials, hosted operations or security assurance."
+          }
+        ]
+      },
+      "checklistAlignment": {
+        "basis": "editorial_mapping",
+        "sources": [
+          "coordination",
+          "gatekeepers"
+        ],
+        "rationale": "Shared mapping tasks and inspectable code partially address coordination and access to building common geographic infrastructure. They do not establish equitable representation or checklist adoption.",
+        "adoption": "not_verified",
+        "mappedAt": "2026-12-11",
+        "sourceUrls": [
+          "https://openstreetmap.us/about/",
+          "https://openstreetmap.us/our-work/maproulette/",
+          "https://openstreetmap.us/news/2026/01/maproulette-and-osmcha-become-programs/"
+        ]
+      }
+    },
+    {
+      "category": "Justice & public goods",
+      "externalEvaluator": null,
+      "evaluatorUrl": null,
+      "evidenceLevel": "Dated primary-source mechanism and identity review; no independent effectiveness validation in this batch",
+      "confidence": "Low–medium for the documented mechanism; low for causal impact and funding comparisons",
+      "scoreStatus": "editorial_hypothesis",
+      "lastReviewed": "2026-12-11",
+      "reviewBatch": "2026-12-11-tools-01",
+      "selectionStatement": "Illustrative, scoped inclusion; no independent evaluator recommendation verified in this batch",
+      "evaluatorLabel": null,
+      "selectionType": "illustrative",
+      "evaluatorStatus": "not_verified",
+      "id": "open-knowledge-brasil",
+      "name": "Open Knowledge Brasil",
+      "website": "https://ok.org.br/",
+      "mechanism": "Make public gazettes reusable for civil-society scrutiny",
+      "summary": "Open Knowledge Brasil develops civic technology and data skills for civil society. Querido Diário collects municipal official gazettes so journalists and public-interest organizations can investigate decisions without each rebuilding the collection pipeline.",
+      "sources": [
+        {
+          "url": "https://ok.org.br/sobre/",
+          "title": "OKBR — nonprofit association, mission and chapter relationship",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://ok.org.br/transparencia/",
+          "title": "OKBR — current governance disclosures and 2025 statute link",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://ok.org.br/wp-content/uploads/2025/10/250728_Estatuto-Social-Open-Knowledge-Brasil-28.07.2025.pdf",
+          "title": "2025 statute — association, CNPJ and legal scope; registered October 1, 2025",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://ok.org.br/projetos/",
+          "title": "OKBR — civic tools and Querido Diário project context",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/okfn-brasil/querido-diario",
+          "title": "Querido Diário gazette scraper — repository, README and archive-status check",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/okfn-brasil/querido-diario/blob/main/LICENSE.md",
+          "title": "Querido Diário gazette scraper — inspected MIT license file",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        }
+      ],
+      "scores": {
+        "depth": 3,
+        "reach": 3,
+        "durability": 2,
+        "scalability": 4,
+        "additionality": null,
+        "agency": null
+      },
+      "rationales": {
+        "depth": "Lowering barriers to inspecting official decisions can change access to public accountability infrastructure, although searchable publication alone does not secure responsive institutions.",
+        "reach": "Gazette collection and civic-data learning are designed for multiple municipalities and civil-society users; coverage and actual institutional consequences were not independently audited.",
+        "durability": "Collected documents, public code and data skills can remain useful, but changing publisher sites, indexing and sustainable maintenance require continuous work.",
+        "scalability": "Reusable collection software can be adapted across sources without rebuilding the whole system; parser maintenance, local formats and responsible use remain necessary.",
+        "additionality": "Unknown: current activity and funding appeals do not establish the marginal funding gap, delivery capacity or what an additional unrestricted donation would change.",
+        "agency": "Unknown: staff elections, community feedback and user-centred design do not establish affected people’s binding authority over budgets, priorities, deployment or withdrawal."
+      },
+      "limitations": "The 2025 statute identifies Open Knowledge Brasil, also Rede pelo Conhecimento Livre, as a nonprofit private association, CNPJ 19.131.243/0001-97. The site’s chapter relationship to the UK Open Knowledge Foundation does not make it the same legal entity; the Brazilian association is separately scoped and counted once, not once per project. The repository reviewed here is Querido Diário’s gazette-scraping component under MIT, not an assumed LGPL license or a uniform grant for every ecosystem service. Publication rights, personal data in gazettes, trademarks, dependencies and hosted API/service terms remain separate. Registry publication is not a fresh tax-eligibility audit, and neither open documents nor training prove investigations, government response, privacy protection or reduced corruption.",
+      "falsifiableClaim": "When a civic organization uses Querido Diário for a defined municipal monitoring task, does independent checking show more complete, traceable detection of relevant decisions with less duplicated collection work, without unacceptable omissions or personal-data harm?",
+      "evaluationScope": "The distinct Brazilian nonprofit association and its civic-data enabling work, with Querido Diário’s named scraper as the license-checked example; not the UK foundation, every affiliated chapter or every downstream investigation.",
+      "tooling": {
+        "kind": "software",
+        "summary": "Reusable gazette-collection code and civic-data learning can help charities and journalists monitor public decisions without building separate collection systems.",
+        "sourceUrls": [
+          "https://ok.org.br/sobre/",
+          "https://ok.org.br/transparencia/",
+          "https://ok.org.br/wp-content/uploads/2025/10/250728_Estatuto-Social-Open-Knowledge-Brasil-28.07.2025.pdf"
+        ],
+        "reviewedAt": "2026-12-11"
+      },
+      "openSource": {
+        "status": "license_verified",
+        "reviewedAt": "2026-12-11",
+        "projects": [
+          {
+            "name": "Querido Diário gazette scraper",
+            "repositoryUrl": "https://github.com/okfn-brasil/querido-diario",
+            "licenseUrl": "https://github.com/okfn-brasil/querido-diario/blob/main/LICENSE.md",
+            "licenseLabel": "MIT",
+            "licenseBlobSha": "79f2987ea74e09e6c2b5c94af6cb1dd5a987119e",
+            "role": "maintainer",
+            "repositoryStatus": "not_archived",
+            "scope": "OKBR develops the Querido Diário ecosystem; this named repository specifically collects official gazettes from publisher sites. The MIT file covers this code, not every frontend/API component, source-document rights, personal records or hosted service guarantees."
+          }
+        ]
+      },
+      "checklistAlignment": {
+        "basis": "editorial_mapping",
+        "sources": [
+          "coordination",
+          "gatekeepers"
+        ],
+        "rationale": "Shared data pipelines and easier access to public decision records partially address coordination and gatekeeping around accountability infrastructure. This is not evidence that institutions acted on the information.",
+        "adoption": "not_verified",
+        "mappedAt": "2026-12-11",
+        "sourceUrls": [
+          "https://ok.org.br/sobre/",
+          "https://ok.org.br/transparencia/",
+          "https://ok.org.br/wp-content/uploads/2025/10/250728_Estatuto-Social-Open-Knowledge-Brasil-28.07.2025.pdf"
+        ]
+      }
+    },
+    {
+      "category": "Justice & public goods",
+      "externalEvaluator": null,
+      "evaluatorUrl": null,
+      "evidenceLevel": "Dated primary-source mechanism and identity review; no independent effectiveness validation in this batch",
+      "confidence": "Low–medium for the documented mechanism; low for causal impact and funding comparisons",
+      "scoreStatus": "editorial_hypothesis",
+      "lastReviewed": "2026-12-11",
+      "reviewBatch": "2026-12-11-tools-01",
+      "selectionStatement": "Illustrative, scoped inclusion; no independent evaluator recommendation verified in this batch",
+      "evaluatorLabel": null,
+      "selectionType": "illustrative",
+      "evaluatorStatus": "not_verified",
+      "id": "open-state-foundation",
+      "name": "Open State Foundation",
+      "website": "https://openstate.eu/",
+      "mechanism": "Build reusable public-information and accountability infrastructure",
+      "summary": "Open State Foundation develops transparency tools and works on access to government information. Its current VraagHetZe platform lets people ask questions and see politicians’ public answers; the code is a reusable civic-infrastructure example.",
+      "sources": [
+        {
+          "url": "https://openstate.eu/wie-we-zijn/",
+          "title": "Open State — current foundation mission and digital transparency work",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://openstate.eu/cijfers-beleid/",
+          "title": "Open State — Stichting scope, KvK, RSIN and disclosures",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://openstate.eu/tools/",
+          "title": "Open State — current tools including VraagHetZe",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/openstate/open-raadsinformatie",
+          "title": "ORI Classic README — announced November 1, 2026 shutdown and replacement, not a current service endorsement",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/openstate/vraaghetze",
+          "title": "VraagHetZe — repository, README and archive-status check",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/openstate/vraaghetze/blob/main/LICENSE",
+          "title": "VraagHetZe — inspected EUPL-1.2 license file",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        }
+      ],
+      "scores": {
+        "depth": 3,
+        "reach": 3,
+        "durability": 3,
+        "scalability": 4,
+        "additionality": null,
+        "agency": null
+      },
+      "rationales": {
+        "depth": "Reusable transparency infrastructure and access-to-information work target institutional openness, while a public question or dataset does not itself create enforceable accountability.",
+        "reach": "Tools and advice can serve multiple civic and public institutions; repository activity and a national audience are not measured active reach or representative participation.",
+        "durability": "Open code and institutional transparency routines may survive one grant, but the retired ORI Classic API demonstrates that services, integrations and maintenance are not permanent.",
+        "scalability": "Reusable civic software can be adapted by other organizations, with hosting, email delivery, moderation and jurisdiction-specific implementation still requiring effort.",
+        "additionality": "Unknown: current activity and funding appeals do not establish the marginal funding gap, delivery capacity or what an additional unrestricted donation would change.",
+        "agency": "Unknown: staff elections, community feedback and user-centred design do not establish affected people’s binding authority over budgets, priorities, deployment or withdrawal."
+      },
+      "limitations": "The current disclosure page identifies the Dutch foundation, KvK 02094171 and RSIN 816078105, and states ANBI status; this is not an independent current tax audit. The license-checked example is VraagHetZe under EUPL-1.2, not every Open State tool. Its README includes email, authentication and moderation infrastructure; open code does not imply free hosting, unrestricted reuse of participant content or a guarantee that politicians answer. The separately inspected ORI Classic README announces shutdown on November 1, 2026 and replacement by OpenBesluitvorming; it is not treated as a current supported API or a badge for another operator’s replacement. The GitHub archive flag was still false at inspection, which does not override the deprecation notice. No security, source-data quality, government responsiveness or causal accountability result was independently validated.",
+      "falsifiableClaim": "For a civic organization using a defined Open State tool, do users gain accurate and timely access to consequential public information or traceable answers that were previously inaccessible, counting moderation and maintenance and testing for exclusion?",
+      "evaluationScope": "The Dutch Open State Foundation’s transparency work and the named current VraagHetZe repository, not every similarly named open-data body, the retired ORI Classic service or all operators of its replacement.",
+      "tooling": {
+        "kind": "software",
+        "summary": "Inspectable civic tools and transparency expertise can help public-interest organizations obtain and use government information without duplicating the whole platform.",
+        "sourceUrls": [
+          "https://openstate.eu/wie-we-zijn/",
+          "https://openstate.eu/cijfers-beleid/",
+          "https://openstate.eu/tools/"
+        ],
+        "reviewedAt": "2026-12-11"
+      },
+      "openSource": {
+        "status": "license_verified",
+        "reviewedAt": "2026-12-11",
+        "projects": [
+          {
+            "name": "VraagHetZe",
+            "repositoryUrl": "https://github.com/openstate/vraaghetze",
+            "licenseUrl": "https://github.com/openstate/vraaghetze/blob/main/LICENSE",
+            "licenseLabel": "EUPL-1.2",
+            "licenseBlobSha": "c29ce2f83567a712d0cc285d0ced6668e455926a",
+            "role": "maintainer",
+            "repositoryStatus": "not_archived",
+            "scope": "Open State’s current tools page links VraagHetZe and its organization hosts the active repository. This EUPL-1.2 check covers that named codebase, with attribution/source and copyleft obligations; it excludes participant content, dependencies, SendGrid terms, hosting and every other foundation project."
+          }
+        ]
+      },
+      "checklistAlignment": {
+        "basis": "editorial_mapping",
+        "sources": [
+          "coordination",
+          "gatekeepers"
+        ],
+        "rationale": "Reusable transparency tools partially address coordination and barriers to public information. The mapping does not establish democratic response, participation rights or checklist adoption.",
+        "adoption": "not_verified",
+        "mappedAt": "2026-12-11",
+        "sourceUrls": [
+          "https://openstate.eu/wie-we-zijn/",
+          "https://openstate.eu/cijfers-beleid/",
+          "https://openstate.eu/tools/"
+        ]
+      }
+    },
+    {
+      "category": "Justice & public goods",
+      "externalEvaluator": null,
+      "evaluatorUrl": null,
+      "evidenceLevel": "Dated primary-source mechanism and identity review; no independent effectiveness validation in this batch",
+      "confidence": "Low–medium for the documented mechanism; low for causal impact and funding comparisons",
+      "scoreStatus": "editorial_hypothesis",
+      "lastReviewed": "2026-12-11",
+      "reviewBatch": "2026-12-11-tools-01",
+      "selectionStatement": "Illustrative, scoped inclusion; no independent evaluator recommendation verified in this batch",
+      "evaluatorLabel": null,
+      "selectionType": "illustrative",
+      "evaluatorStatus": "not_verified",
+      "id": "public-knowledge",
+      "name": "Public Knowledge",
+      "website": "https://publicknowledge.org/",
+      "mechanism": "Develop shared policy capacity around communications and knowledge access",
+      "summary": "Public Knowledge combines policy advocacy, reusable public analysis and advocate training on internet access, communications and copyright. Its enabling hypothesis is stronger civil-society capacity to engage the rules governing access to technology and knowledge.",
+      "sources": [
+        {
+          "url": "https://publicknowledge.org/about-us/",
+          "title": "Public Knowledge — current mission, 501(c)(3) statement and content terms",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://publicknowledge.org/sources-of-funding-for-public-knowledge/",
+          "title": "Public Knowledge — funding policy and dated 2025 donor disclosures",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://publicknowledge.org/pk-trains/",
+          "title": "PKTrains — public-interest advocate training and resources",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        },
+        {
+          "url": "https://charities.systemicaltruism.com/api/registry?q=522336690&limit=3",
+          "title": "Fixed September 8, 2026 IRS identity snapshot — Public Knowledge",
+          "type": "official",
+          "accessedAt": "2026-12-11"
+        }
+      ],
+      "scores": {
+        "depth": 3,
+        "reach": 3,
+        "durability": 3,
+        "scalability": 3,
+        "additionality": null,
+        "agency": null
+      },
+      "rationales": {
+        "depth": "Advocacy on copyright, network access and platform rules aims at institutional incentives and barriers rather than only helping individual users navigate existing restrictions.",
+        "reach": "Policy and coalition work can affect multiple institutions and civil-society organizations, but access to policymakers does not demonstrate adoption or attributable public benefit.",
+        "durability": "Implemented rules and advocate skills can persist, while enforcement, reversals, litigation and staff continuity require ongoing work and cannot be assumed.",
+        "scalability": "Public analyses and training resources can be reused across organizations; specialist legal expertise, coalition trust and jurisdictional differences constrain replication.",
+        "additionality": "Unknown: current activity and funding appeals do not establish the marginal funding gap, delivery capacity or what an additional unrestricted donation would change.",
+        "agency": "Unknown: staff elections, community feedback and user-centred design do not establish affected people’s binding authority over budgets, priorities, deployment or withdrawal."
+      },
+      "limitations": "Scoped to Public Knowledge, EIN 52-2336690, whose official 501(c)(3) statement matches the fixed IRS identity snapshot; this is not a current tax-eligibility or financial audit. Its funding page labels its donor list as 2025 and includes corporate technology/telecommunications support as well as foundations and individuals. Stated mission independence is not an independent audit of influence, and the disclosure excludes some anonymous donations. Website material is CC BY-SA 4.0, not evidence of an inspected open-source software project; no software badge is assigned. PKTrains and other programmes are not counted as separate charities. Advocacy visibility, fellowships and proposed policies do not independently establish enacted reforms, implementation, beneficiary authority or measured effectiveness.",
+      "falsifiableClaim": "When a civil-society coalition uses a specific Public Knowledge analysis or trained advocate, can a traceable, implemented public-interest rule or practice be distinguished from publicity alone, with evidence on access, enforcement and unintended consequences?",
+      "evaluationScope": "Public Knowledge’s nonprofit public-interest policy capacity and advocate training, not every donor, coalition partner, PKTrains as a separate entity or all outcomes associated with supported policy positions.",
+      "tooling": {
+        "kind": "capacity",
+        "summary": "Shared legal/policy analysis and advocate training can help civil-society organizations engage communications and knowledge-access rules without reproducing all specialist expertise.",
+        "sourceUrls": [
+          "https://publicknowledge.org/about-us/",
+          "https://publicknowledge.org/sources-of-funding-for-public-knowledge/",
+          "https://publicknowledge.org/pk-trains/"
+        ],
+        "reviewedAt": "2026-12-11"
+      },
+      "checklistAlignment": {
+        "basis": "editorial_mapping",
+        "sources": [
+          "coordination",
+          "gatekeepers"
+        ],
+        "rationale": "Coalition learning and work on access rules partially connect to coordination and gatekeepers. This is an editorial mechanism mapping, not endorsement of each policy or evidence of checklist adoption.",
+        "adoption": "not_verified",
+        "mappedAt": "2026-12-11",
+        "sourceUrls": [
+          "https://publicknowledge.org/about-us/",
+          "https://publicknowledge.org/sources-of-funding-for-public-knowledge/",
+          "https://publicknowledge.org/pk-trains/"
         ]
       }
     }

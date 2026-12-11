@@ -5,7 +5,7 @@ import {inspectReviewLedger} from '../src/review-ledger.mjs';
 const data=JSON.parse(readFileSync(new URL('../data/charities.json',import.meta.url)));
 const ledger=JSON.parse(readFileSync(new URL('../data/review-ledger.json',import.meta.url)));
 test('review decisions cover the cohort exactly and never count queued/deferred/excluded leads',()=>{
-  assert.deepEqual(inspectReviewLedger(ledger,data),{included:206,queued:5,deferred:18,excluded:2,target:200,remaining:0});
+  assert.deepEqual(inspectReviewLedger(ledger,data),{included:212,queued:5,deferred:18,excluded:2,target:200,remaining:0});
   assert.equal(ledger.goal.status,'complete');
   assert.equal(ledger.entries.filter(e=>e.status==='included').length,data.charities.length);
 });
