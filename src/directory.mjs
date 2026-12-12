@@ -1,4 +1,4 @@
-import {causeLabels,stateLabels} from './registry-labels.mjs';
+import {causeLabels,stateLabels,normalize} from './registry-labels.mjs';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const number=n=>Number(n).toLocaleString('en-US');
@@ -23,9 +23,12 @@ async function load(){
   const p=currentParams(),q=p.get('q')||'';
   active?.abort();const request=++sequence;
   const digits=/^[\d -]+$/.test(q)?q.replace(/[^0-9]/g,''):'';
-  if(q && !/[a-zA-Z]{3}/.test(q) && digits.length<3){
+  if(q && !normalize(q).split(' ').some(term=>term.length>=3) && digits.length<3){
     $('#registry-status').textContent='Enter at least three letters or three EIN digits.';
-    $('#registry-results').innerHTML='';$('#registry-pages').hidden=true;return;
+    $('#registry-results').innerHTML='';
+    $('#registry-results').setAttribute('aria-busy','false');
+    $('#registry-pages').hidden=true;
+    return;
   }
   p.set('offset',offset);p.set('limit','25');
   active=new AbortController();
@@ -38,7 +41,7 @@ async function load(){
     if(!response.ok)throw new Error(result.error||'The registry is temporarily unavailable.');
     if(request!==sequence)return;
     lastResult=result;
-    const shared=currentParams();history.replaceState(null,'','/directory/'+(shared.size?'?'+shared:''));
+    const shared=currentParams();history.replaceState(null,'','/directory/'+(shared.size?'?'+shared:'')+location.hash);
     $('#registry-status').textContent=result.total?`${number(result.total)} matching organizations · showing ${number(offset+1)}–${number(offset+result.results.length)} · alphabetical order`:'No organizations match this search. Try a different name, location or cause.';
     $('#registry-results').innerHTML=result.results.map(r=>`<article class="registry-row"><div><button class="registry-name" data-detail="${r.ein}">${esc(r.name)} <span>↗</span></button><p>${esc(r.city)}, ${esc(stateLabels[r.state]||r.state)} <span class="registry-ein">EIN ${r.ein.slice(0,2)}-${r.ein.slice(2)}</span></p><div class="tags"><span class="tag">${esc(r.category)}</span><span class="tag">${esc(r.organizationType)}</span></div></div><div class="registry-row-state"><span class="status">Assessment pending</span><button class="small-button" data-detail="${r.ein}">Inspect record →</button></div></article>`).join('')||'<div class="empty">Try a word from the organization’s official name, its city, or its EIN. The registry covers IRS-recognized 501(c)(3) entities; the assessment cohort also includes international organizations.</div>';
     $('#registry-pages').hidden=!result.total;
@@ -51,7 +54,17 @@ async function load(){
   } finally {if(request===sequence)$('#registry-results').setAttribute('aria-busy','false');}
 }
 $('#registry-form').addEventListener('submit',e=>{e.preventDefault();clearTimeout(debounce);offset=0;load();});
-$('#registry-search').addEventListener('input',()=>{clearTimeout(debounce);offset=0;debounce=setTimeout(load,350);});
+$('#registry-search').addEventListener('input',()=>{
+  // Retire the old response immediately, before the next debounced request starts.
+  clearTimeout(debounce);
+  ++sequence;
+  active?.abort();
+  offset=0;
+  $('#registry-pages').hidden=true;
+  $('#registry-results').setAttribute('aria-busy','true');
+  $('#registry-status').textContent='Updating results…';
+  debounce=setTimeout(load,350);
+});
 for(const id of ['registry-state','registry-cause'])$('#'+id).addEventListener('change',()=>{clearTimeout(debounce);offset=0;load();});
 $('#registry-clear').addEventListener('click',()=>{clearTimeout(debounce);$('#registry-search').value='';$('#registry-state').value='';$('#registry-cause').value='';offset=0;load();});
 $('#registry-prev').addEventListener('click',()=>{offset=Math.max(0,offset-25);load();$('#registry-form').scrollIntoView({block:'start'});});
